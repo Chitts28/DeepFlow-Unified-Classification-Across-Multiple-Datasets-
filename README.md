@@ -1,17 +1,4 @@
 # Mini - Project 1
-## Group Number 22
-
-Team Members:
-
-- Hardik Jindal (220420) 
-
-- Naman Gupta (220686)
-
-- Gupil (220416) 
-
-- Trijal Srivastava (221144) 
-
-- Harshit Srivastava (220444) 
 
 
 ## Overview
